@@ -1,0 +1,491 @@
+{
+  "savedAt": "2026-12-03T12:00:00.000Z",
+  "site": {
+    "name": "Anna",
+    "fullName": "Anna Pham",
+    "role": "a graphic designer creating designs",
+    "tagline": "that look great and feel right.",
+    "description": "Anna Pham is a graphic designer and social media manager with a passion for cohesive brands and design.",
+    "email": "tnadp17@gmail.com",
+    "portrait": "/media/1794675708695-vuu64l.webp",
+    "contactHeading": "Ready to work together?",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/nga-pham-doan/"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/by_annapham/"
+      },
+      {
+        "label": "Behance",
+        "href": "https://www.behance.net/thuyngapham"
+      }
+    ],
+    "skills": [
+      "Brand identity",
+      "Social media marketing",
+      "Content creation",
+      "Video editing",
+      "UX/UI design"
+    ],
+    "about": {
+      "heading": "About",
+      "highlight": "me!",
+      "statement": "I'm a graphic designer & marketer with a strong passion for brand identity. With knowledge in UX design and social media, I enjoy creating visually compelling designs that not only look great but also enhance the user experience!",
+      "photo": "/media/1794676512730-ip71gv.webp",
+      "folders": [
+        {
+          "label": "UX/UI",
+          "image": "/about/ux-ui-dashboard.jpg"
+        },
+        {
+          "label": "claude_code",
+          "image": "/about/claude-code.svg"
+        },
+        {
+          "label": "b2b_design",
+          "image": "/media/1794676593614-8ijzbs.webp"
+        }
+      ],
+      "tools": [
+        {
+          "short": "Ps",
+          "name": "Adobe Photoshop"
+        },
+        {
+          "short": "Ai",
+          "name": "Adobe Illustrator"
+        },
+        {
+          "short": "Id",
+          "name": "Adobe InDesign"
+        },
+        {
+          "short": "Xd",
+          "name": "Adobe XD"
+        },
+        {
+          "short": "Fg",
+          "name": "Figma"
+        },
+        {
+          "short": "Fc",
+          "name": "Final Cut Pro"
+        },
+        {
+          "short": "Cv",
+          "name": "Canva"
+        },
+        {
+          "short": "Cc",
+          "name": "CapCut"
+        },
+        {
+          "short": "Ma",
+          "name": "Meta Ads Manager"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Education",
+          "body": "<span><font color=\"#000001\"><p><font face=\"sans\"><span class=\"w700\"><font size=\"3\">Noroff, Norway</font><br></span><font size=\"3\"><span class=\"w500\"><span class=\"w500\"><font color=\"#000001\">UX-design&nbsp;</font></span></span></font></font></p><p><font face=\"sans\" size=\"2\"><i>2022-2023</i></font></p><p><span><br></span></p><p><font face=\"sans\" size=\"3\"><span><span class=\"w700\">Teesside University, United Kingdom<br></span></span></font><font face=\"sans\"><font size=\"3\" color=\"#000001\"><span class=\"w500\"><span class=\"w500\">BA Graphic Design &amp; Illustration</span></span></font><span><br></span><font size=\"2\"> First Class Honours</font></font></p><p><font face=\"sans\" size=\"2\"><i>2021 – 2022</i></font></p><p><font face=\"sans\" size=\"3\"><span><i><br></i></span></font></p><p><font face=\"sans\" size=\"3\"><span><span class=\"w700\">Noroff, Norway<br></span></span></font></p><p><font face=\"sans\" size=\"3\"><span><span class=\"w700\"><span class=\"w500\"><span class=\"w500\">Graphic Design</span></span></span></span></font></p><p><font face=\"sans\"><span class=\"w700\"><span class=\"w500\"><i><font size=\"2\"><span class=\"w400\">2019-2021</span></font></i></span></span></font></p></font></span><div><i><font color=\"#000001\"><br></font></i></div><div><span><span><span class=\"w700\"><font face=\"title\" color=\"#000001\"><span class=\"w300\">Courses</span></font></span></span></span></div><div><font color=\"#000001\"><span class=\"w700\">Coursera</span></font></div><div><font color=\"#000001\"></font></div><span class=\"w500\"><div><font color=\"#000001\">Meta Social Media Marketing Professional</font></div><div><font color=\"#000001\">How to Set a Budget and Schedule for Your Facebook Ads</font></div></span><div><font color=\"#000001\"></font></div><div><font color=\"#000001\"><br></font></div><div><font color=\"#000001\"><span class=\"w700\">Udemy</span></font></div><div><font color=\"#000001\"></font></div><span class=\"w500\"><div><font color=\"#000001\">Graphic Design Masterclass</font></div><div><font color=\"#000001\">After Effects – Motion Graphics</font></div><div><font color=\"#000001\">User Experience – Adobe XD</font></div><div><font color=\"#000001\">Build Responsive Websites with HTML</font></div></span><div><font color=\"#000001\"></font></div><div><font><br></font></div><div><font><br></font></div>"
+        },
+        {
+          "title": "Work Experience",
+          "body": "<p></p><span class=\"w500\"><p><font face=\"sans\" color=\"#000001\"><span class=\"w700\">Grafisk designer</span></font></p><p><font><span><span><span class=\"z\" style=\"font-size: 0.82em; --tz: 0.82\">Vitamail AS · Sep 2024 – Present</span></span></span></font></p><ul><li><span><font color=\"#000001\">Developed the company's brand guide</font></span></li><span class=\"w500\"><li><span><font face=\"sans\" size=\"3\" color=\"#000001\">Designed product ads and listing images for Amazon and Nordic pharmacy retailers, adapted to each chain's own brand guidelines -</font></span><i>Vita · Matas · Med24 · Life · Boots · Apoteket · Apotera and more</i></li></span></ul><ul><span class=\"w500\"><font color=\"#000001\"><li><span><font face=\"sans\" size=\"3\">Designed visual content for the Amazon brand store</font></span></li><li><span><font face=\"sans\" size=\"3\">Used AI extensively to create product images and produce content</font></span></li><li>Created dashboards for project management</li></font></span></ul><font color=\"#000001\"><span></span><span class=\"w700\"><span><br></span><span>Grafisk designer &amp; markedsføringsansvarlig</span></span><span></span></font><br><p><font color=\"#000002\"><font size=\"2\"></font><span><span><span class=\"z\" style=\"font-size: 0.82em; --tz: 0.82\">Bislett Kebab House AS · Nov 2023 – Sep 2024</span></span></span></font></p><ul><li><span><font color=\"#000001\">Produced photo and video content for social media and website</font></span></li><span class=\"w500\"><li><p><span><font face=\"sans\" size=\"3\" color=\"#000001\">Further developed the brand guidelines</font></span></p></li><li><p><span><font face=\"sans\" size=\"3\" color=\"#000001\">Designed and marketed sales campaigns</font></span></p></li><li><p><font>Redesigned the company website</font></p></li><li><p><span><font face=\"sans\" size=\"3\" color=\"#000001\">Managed print materials</font></span></p></li></span></ul><font><span><br></span></font><p><span><span><font face=\"sans\" size=\"3\" color=\"#000001\"><span class=\"w600\"><span class=\"w700\">Graphic Design &amp; Marketing Consultant</span></span></font></span></span><br><font size=\"2\" color=\"#000002\">Hy’s AS · 2022 – 2023</font></p></span><p><font color=\"#000001\"></font></p>",
+          "bodyStyle": {
+            "ls": 0.02,
+            "lh": 1.7,
+            "gap": 0.1
+          }
+        },
+        {
+          "title": "Skills",
+          "body": "<span><span><font size=\"3\" color=\"#000001\"><span></span><span class=\"w500\"><span></span><span class=\"w500\"><span>Brand Identity</span><br><span>Content Production</span><br><span>Social Media Marketing</span><br><span>AI-Design Workflows</span><br><span>UX/UI Design</span><br><span>Photography</span><br><span>Video Editing</span><br><span>Illustration</span></span><span></span></span></font><span></span></span><b><span></span></b></span>"
+        },
+        {
+          "title": "Software",
+          "body": "<font color=\"#000001\"><span class=\"w700\">Design</span>: <br><span class=\"w500\">Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe XD, Figma</span><br><span class=\"w700\">Video:</span> <br><span class=\"w500\">Final Cut Pro, CapCut,&nbsp;<span>Canva</span></span><span></span><br><span class=\"w700\">Marketing:</span> <br><span class=\"w500\">Meta Ads Manager</span><br><span class=\"w700\">Other:</span><span></span><br><span><span class=\"w500\">Claude Code</span></span><font color=\"#000001\"><br></font><br></font>",
+          "wide": false
+        },
+        {
+          "title": "Languages",
+          "body": "<font color=\"#000001\"><span></span><span class=\"w500\"><span>Norwegian</span><br><span>English</span><br><span>Vietnamese</span></span><span></span></font>"
+        }
+      ],
+      "cardsWidth": 1600,
+      "punchline": [
+        "Hiring",
+        "her."
+      ]
+    }
+  },
+  "projects": [
+    {
+      "slug": "fibre-me",
+      "title": "Fibre Me",
+      "description": "Packaging design for Fibre Me, a vegetable snack brand with three flavors. The project includes product photography and commercial video. \nCreated for a design brief competition and selected as the winning entry.",
+      "category": "Packaging",
+      "campaign": "FIBRE ME SNACK",
+      "year": "2026",
+      "cover": "/media/1794841004603-mam47f.webp",
+      "gallery": [
+        "/media/1794859214102-bv6fca.mov",
+        "/media/1794859226677-b2spa4.webp",
+        "/media/1794859246304-iuxalu.mp4",
+        "/media/1794859257352-zr5s3k.webp",
+        "/media/1794859269507-5o9vuc.mov",
+        "/media/1794859279599-kijl7c.webp"
+      ],
+      "tint": "#ffebfc",
+      "coverFrame": {
+        "r": 1,
+        "c": 0
+      },
+      "galleryFrames": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ],
+      "gapX": 8,
+      "gapY": 8,
+      "thumb": "/media/1794925987619-q560vf.webp",
+      "looks": {
+        "description": {
+          "fw": "full",
+          "s": 0.85,
+          "c": "ink",
+          "w": 500
+        }
+      }
+    },
+    {
+      "slug": "branding",
+      "title": "Brand & E-commerce Design",
+      "description": "Brand guidelines, retail content, store design and a brand book created at 4HIM & HER. \nThe work covers the main brand and its sub-brands, with materials for e-commerce, retailers and business partners",
+      "category": "BRANDING",
+      "campaign": "4 HIM & HER",
+      "year": "2025 - 2026",
+      "cover": "/media/1794860352388-dqbmjt.webp",
+      "gallery": [
+        "<span><span><font face=\"title\">Brand Guidelines</font></span><br><p><span><font face=\"sans\" size=\"4\"><span><span class=\"w400\">A new brand color chosen to work alongside the main brand and sub-brands. The guidelines define how to use the logo, color and typography, and include presentation templates and examples for print and digital materials.</span></span></font></span></p></span>",
+        "/media/1794860426445-edjr62.webp",
+        "/media/1794863736889-ubula1.mp4",
+        "<span><font face=\"title\">Brand &amp; E-commerce Design</font></span><br><p><span></span></p><p><span><font face=\"sans\" size=\"5\"><span></span><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><span>Brand guidelines, retail content, store design and a brand book created at 4HIM &amp; HER. The work covers the main brand and its sub-brands, with materials for e-commerce, retailers and business partners</span><span> </span></span></span></span><span></span></font></span></p>",
+        "/media/1794865146582-ekg2z4.webp",
+        "<span><font face=\"title\" color=\"#000001\">Amazon Brand Store</font></span><br><p></p><p><span><span><font face=\"sans\" size=\"3\" color=\"#000001\"><span class=\"w500\"><span class=\"w400\"><span><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><span class=\"w500\">Redesign of the 4HIM &amp; HER Amazon brand store. Products are organized into categories and paired with lifestyle imagery, giving the brand a more professional look.</span></span></span></span></span></span></span></font></span></span></p>",
+        "/media/1794910134950-x59g9r.mp4",
+        "<font color=\"#000001\"><font face=\"title\"><span><i>Brandbook</i></span></font><br></font><p><font color=\"#000001\"><span></span></font></p><p><font color=\"#000001\"><span></span></font></p><p><font face=\"sans\" size=\"4\" color=\"#000001\"><span>A brand book for presenting the company and its products to retailers and business partners.&nbsp;</span></font></p><p><font face=\"sans\" size=\"4\" color=\"#000001\"><span>It shows an overview of all the products and color palettes, bringing the brand story and product information together in one presentation.</span><span>&nbsp;</span></font></p>",
+        "/media/1794910088597-nw9g8g.webp"
+      ],
+      "tint": "#c8f5d0",
+      "coverFrame": {
+        "c": 0
+      },
+      "galleryFrames": [
+        {
+          "t": true,
+          "a": 1,
+          "w": 100,
+          "l": {
+            "al": "c",
+            "c": "ink"
+          },
+          "pt": 30,
+          "pb": 10
+        },
+        {
+          "w": 50,
+          "c": 0,
+          "r": 0.8
+        },
+        {
+          "r": 0.8,
+          "c": 0
+        },
+        {
+          "t": true,
+          "a": 1,
+          "l": {
+            "al": "c",
+            "c": "ink"
+          },
+          "pt": 30,
+          "pb": 34,
+          "sp": {
+            "lh": 1.3,
+            "gap": 0
+          }
+        },
+        {
+          "w": 100,
+          "r": 0.563,
+          "c": 0
+        },
+        {
+          "t": true,
+          "w": 100,
+          "l": {
+            "al": "c"
+          },
+          "pt": 18,
+          "pb": 24,
+          "sp": {
+            "lh": 1.55
+          }
+        },
+        {
+          "w": 100,
+          "r": 0.563,
+          "c": 0
+        },
+        {
+          "t": true,
+          "a": 1,
+          "l": {
+            "al": "c"
+          },
+          "pt": 8,
+          "pb": 28,
+          "sp": {
+            "lh": 1.4
+          }
+        },
+        {
+          "w": 100,
+          "r": 0.563,
+          "c": 0
+        }
+      ],
+      "gapX": 8,
+      "gapY": 8,
+      "thumb": "/media/1795007679173-kt7s77.webp",
+      "looks": {
+        "description": {
+          "fw": "full",
+          "w": 500,
+          "s": 0.85,
+          "c": "ink"
+        },
+        "title": {
+          "fw": "full"
+        }
+      },
+      "textSp": {
+        "lh": 1.4
+      }
+    },
+    {
+      "slug": "product-imagery",
+      "title": "AI Product Visualization",
+      "description": "An AI workflow for 4HIM & HER, turning existing packaging artwork into photorealistic product imagery. The process combines AI generation, art direction and digital refinement to create packshots, lifestyle scenes and product group images across the range.",
+      "category": "AI-WORKFLOW",
+      "campaign": "4 HIM & HER",
+      "year": "2025 - 2026",
+      "cover": "/media/1795007961440-687l85.webp",
+      "gallery": [
+        "/media/1794934067225-peundb.webp",
+        "/media/1794920903894-sch201.webp",
+        "/media/1795008065858-89gwuk.webp",
+        "/media/1794923406002-hcbcyz.mp4",
+        "/media/1794921059450-1yjzks.webp",
+        "/media/1794921132907-uykh34.webp",
+        "/media/1795008171729-pschf4.webp",
+        "/media/1794921725055-prd8dy.webp",
+        "/media/1795008239062-a1w9vv.webp",
+        "/media/1795008311401-kloggf.webp"
+      ],
+      "tint": "#eaff6b",
+      "galleryFrames": [
+        {
+          "w": 100,
+          "r": 0.563
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "w": 100,
+          "r": 0.563
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ],
+      "coverFrame": {
+        "r": 0.465,
+        "c": 0
+      },
+      "gapX": 8,
+      "gapY": 8,
+      "looks": {
+        "description": {
+          "fw": "full",
+          "c": "ink",
+          "s": 0.85,
+          "w": 500
+        }
+      },
+      "thumb": "/media/1795008443092-1mbdz2.webp"
+    },
+    {
+      "slug": "lue",
+      "title": "Lue",
+      "description": "A conceptual branding project exploring how visual identity can shape the personality and perception of a collagen brand.\nThe project focuses on developing a cohesive visual language through typography, color, graphic elements, and packaging applications.",
+      "category": "BRANDING",
+      "campaign": "LUE COLLAGEN",
+      "year": "2026",
+      "cover": "/media/1794770068954-qvd7me.webp",
+      "gallery": [
+        "/media/1794751967127-m5cf7a.mp4",
+        "/media/1794753942853-wbz2mg.webp",
+        "/media/1794820414999-cuuyjn.webp",
+        "/media/1794752133115-o3jmli.webp",
+        "/media/1794753785235-wpugij.mp4",
+        "/media/1794753905087-55k1bb.webp",
+        "/media/1794769097909-sej3zt.webp"
+      ],
+      "tint": "#ffffff",
+      "galleryFrames": [
+        {
+          "c": 0,
+          "r": 0.8
+        },
+        {
+          "c": 0,
+          "r": 0.8
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "w": 100,
+          "r": 0.563,
+          "c": 0
+        }
+      ],
+      "gapY": 8,
+      "gapX": 8,
+      "looks": {
+        "description": {
+          "s": 0.85,
+          "c": "ink",
+          "fw": "full",
+          "w": 500
+        }
+      },
+      "coverFrame": {
+        "r": 1
+      },
+      "thumb": "/media/1794925890105-iqii88.webp"
+    }
+  ],
+  "no": {
+    "site.role": "en grafisk designer med øye for",
+    "site.tagline": "branding og UX.",
+    "site.description": "Anna Pham er en grafisk designer og SoMe-ansvarlig med lidenskap for helhetlig merkevare og design.",
+    "site.contactHeading": "Klar for å jobbe sammen?",
+    "site.skills.0": "Merkevareidentitet",
+    "site.skills.1": "SoMe-markedsføring",
+    "site.skills.2": "Innholdsproduksjon",
+    "site.skills.3": "Videoredigering",
+    "site.about.heading": "Litt om",
+    "site.about.highlight": "meg!",
+    "site.about.statement": "Jeg er en grafisk designer og markedsfører med en sterk lidenskap for merkevareidentitet. Med kunnskap innen UX-design og sosiale medier liker jeg å skape visuelt engasjerende design som ikke bare ser bra ut, men som også forbedrer brukeropplevelsen!",
+    "site.about.cards.0.title": "Utdanning",
+    "site.about.cards.0.body": "<font color=\"#000001\"><font><span class=\"w600\">Noroff Skole, Norge</span></font><br><span class=\"w500\">Årsstudium · UX-design&nbsp;</span></font><div><font size=\"2\" color=\"#000001\"><i>2022–2023</i></font><div><span class=\"r\"><font color=\"#000001\"></font></span><span class=\"r\"><font color=\"#000001\">&nbsp;</font></span><font color=\"#000001\"><font><span class=\"w600\"><br>Teesside University, Storbritannia</span></font><br><span class=\"w500\">Bachelor i grafisk design og illustrasjon</span></font><div><font color=\"#000001\"><font size=\"2\"><i>First Class Honours · 2021–2022</i></font><br><br><font><span class=\"w600\">Noroff Skole, Norge</span></font><br><span class=\"w500\">To-årsstudium – grafisk design&nbsp;</span></font></div><div><i><font size=\"2\" color=\"#000001\">2019–2021</font></i></div></div></div><div><i><font color=\"#000001\"><br></font></i></div><div><font color=\"#000001\"><span class=\"w700\"><font face=\"title\"><span class=\"w400\"><span class=\"w400\"><span class=\"w300\">Kurs</span></span></span></font></span><br></font></div><div><font color=\"#000001\"><span class=\"w700\">Coursera</span></font></div><div><font color=\"#000001\"></font></div><span class=\"w500\"><div><font color=\"#000001\">Meta Social Media Marketing Professional</font></div><div><font color=\"#000001\">How to Set a Budget and Schedule for Your Facebook Ads</font></div></span><div><font color=\"#000001\"></font></div><div><font color=\"#000001\"><br></font></div><div><font color=\"#000001\"><span class=\"w700\">Udemy</span></font></div><div><font color=\"#000001\"></font></div><span class=\"w500\"><div><font color=\"#000001\">Graphic Design Masterclass</font></div><div><font color=\"#000001\">After Effects – Motion Graphics</font></div><div><font color=\"#000001\">User Experience – Adobe XD</font></div><div><font color=\"#000001\">Build Responsive Websites with HTML</font></div></span><div><font color=\"#000001\"></font></div><div><br></div>",
+    "site.about.cards.1.title": "Arbeidserfaring",
+    "site.about.cards.1.body": "<p></p><span class=\"w500\"><p><font face=\"sans\" color=\"#000001\"><span class=\"w700\">Grafisk designer</span></font></p><p><font face=\"sans\" size=\"2\"><font color=\"#000001\"></font>Vitamail AS · Sep 2024 – nå</font></p><p></p><ul><li><font face=\"sans\" color=\"#000001\">Utviklet selskapets brand guide</font></li><li><font face=\"sans\"><font color=\"#000001\">Designet produktreklame og listingbilder for Amazon og nordiske retailers i apotekmarkedet, tilpasset hver kjedes egen brand guide </font>-</font><font size=\"2\" color=\"#000002\"><i>Vita · Matas · Med24 · Life · Boots · Apoteket · Apotera m.fl.</i></font></li><li><font color=\"#000001\">Designet visuelt innhold til Amazon-butikken&nbsp;</font></li><li><font face=\"sans\" color=\"#000001\">Brukte AI aktivt til å lage produktbilder og produsere innhold</font></li><li><font color=\"#000001\">Laget dashboards for styring av prosjektarbeid</font></li></ul><p></p><p><font color=\"#000001\"><br></font></p><p><span class=\"w700\"><font color=\"#000001\">Grafisk designer &amp; markedsføringsansvarlig</font></span></p><p><font size=\"2\"><font color=\"#000002\"></font><span>Bislett Kebab House AS · Nov <font face=\"sans\">2023 – Sep 2024</font></span></font></p><p></p><ul><li><font color=\"#000001\">Redesignet <font face=\"sans\">bedriftens</font> nettside</font></li><li><font color=\"#000001\">Produserte foto- og videoinnhold til sosiale medier og nettside</font></li><li><font color=\"#000001\">Håndterte trykkmateriell</font></li><li><font color=\"#000001\">Videreutviklet profilmanualen</font></li><li><font color=\"#000001\">Designet og markedsførte salgskampanjer</font></li><li><font color=\"#000001\">Håndterte trykkmateriell</font></li></ul><p></p><p><font color=\"#000001\"><br></font></p><p><font color=\"#000001\"><span class=\"w600\">Grafisk design- og markedsføringskonsulent</span></font></p><p><font size=\"2\"><font color=\"#000002\"></font><span>Hy’s AS · 2022 – 2023</span></font></p></span><p><font color=\"#000001\"></font></p>",
+    "site.about.cards.2.title": "Ferdigheter",
+    "site.about.cards.2.body": "<span><font face=\"sans\" size=\"3\" color=\"#000001\"><span></span><span class=\"w500\"><span></span><span class=\"w500\"><span>Merkevareidentitet</span><br><span>Innholdsproduksjon</span><br><span>SoMe-markedsføring</span><br><span>UX/UI-design</span><br><span>Fotografi</span><br><span>Videoredigering</span><br><span>Illustrasjon</span></span><span></span></span></font><span></span></span>",
+    "site.about.cards.4.title": "Språk",
+    "site.about.cards.4.body": "<font><b></b></font><span class=\"w600\"><span class=\"w500\"><font color=\"#000001\"><font></font><span class=\"w500\"><font>Norsk</font><div><font>Engelsk</font></div><div><font>Vietnamesisk</font></div></span><div><font></font></div></font></span></span><div><font><b></b></font></div>",
+    "site.about.punchline.0": "Ansett",
+    "site.about.punchline.1": "henne.",
+    "projects.3.title": "Lue",
+    "projects.3.description": "Et konseptuelt merkevareprosjekt som utforsker hvordan visuell identitet kan forme personligheten og oppfatningen av et kollagenmerke. Prosjektet fokuserer på å utvikle et helhetlig visuelt språk gjennom typografi, farger, grafiske elementer og emballasje.",
+    "projects.3.category": "BRANDING",
+    "projects.0.title": "Fibre Me",
+    "projects.0.description": "Emballasjedesign for Fibre Me, et merke for grønnsakssnacks i tre smaker. Prosjektet inkluderer produktfotografering og reklamefilm. Laget for en designkonkurranse og valgt som vinnerbidraget.",
+    "projects.0.category": "Emballasje",
+    "projects.1.title": "Merkevare- og e-handelsdesign",
+    "projects.1.description": "Profilmanual, innhold for netthandel, nettbutikkdesign og en brandbook laget hos 4HIM & HER. \nArbeidet omfatter hovedmerket og undermerkene, med materiell for e-handel, forhandlere og samarbeidspartnere.",
+    "projects.1.category": "BRANDING",
+    "projects.2.title": "AI-produktvisualisering",
+    "projects.2.description": "En AI-arbeidsflyt for 4HIM & HER som gjør eksisterende emballasjegrafikk om til fotorealistiske produktbilder. Prosessen kombinerer AI-generering, art direction og digital etterbehandling for å lage packshots, livsstilsbilder og gruppebilder av produktene i hele sortimentet.",
+    "projects.2.category": "AI-ARBEIDSFLYT",
+    "projects.3.campaign": "LUE COLLAGEN",
+    "site.skills.4": "UX/UI-design",
+    "site.about.cards.3.title": "Programvare",
+    "site.about.cards.3.body": "<font color=\"#000001\"><span class=\"w700\">Design</span>:</font><div><font color=\"#000001\"><span class=\"w500\">Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe XD, Figma</span></font></div><div><font color=\"#000001\"><span class=\"w700\">Video</span>:</font></div><div><font color=\"#000001\"><span class=\"w500\">Final Cut Pro, CapCut, Canva</span></font></div><div><font color=\"#000001\"><span class=\"w700\">Marketing</span>:</font></div><div><font color=\"#000001\"><span class=\"w500\">Meta Ads Manager</span></font></div><div><font color=\"#000001\"><span class=\"w700\">Other</span>:</font></div><div><font color=\"#000001\"><span class=\"w500\">Claude Code</span></font></div>",
+    "projects.1.gallery.0": "<span><span><font face=\"title\">Profilmanual</font></span><br><p><span><span><span class=\"w500\"><font size=\"4\"><span class=\"w500\"><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\">En ny merkevarefarge for å fungere sammen med hovedmerket og undermerkene. Profilmanualen definerer bruken av logo, farger og typografi, og inneholder presentasjonsmaler og eksempler på trykt og digitalt materiale.</span></span></span></span></font></span></span></span></p></span>",
+    "projects.1.gallery.3": "<font color=\"#000001\"><span><span><span class=\"w700\"><font face=\"title\">Produktbilder for netthandel</font></span></span></span><br></font><p><font color=\"#000001\"><span></span></font></p><p><font color=\"#000001\"><span></span></font></p><p><span><font size=\"4\"><span class=\"w500\"><font color=\"#000001\"><span class=\"w500\"><span class=\"w400\"><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><span class=\"w500\">Produktbilder for 4HER Collagen, laget for Amazon og andre nettbutikker. Hvert bilde fremhever et salgsargument, med tekst bygget på produktets viktigste nøkkelord. Bildeserien viser hva produktet er, hvordan det brukes og hva som skiller det fra andre.</span></span></span></span></span></span></font></span></font></span></p>",
+    "projects.1.gallery.5": "<span><font face=\"title\" color=\"#000001\">Amazon Brand Store</font></span><br><p></p><p><span><span><font face=\"sans\" size=\"3\" color=\"#000001\"><span class=\"w500\"><span class=\"w400\"><span><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><span class=\"w500\">Redesign av 4HIM &amp; HER sin Amazon Brand Store. Produktene er organisert i kategorier og kombinert med livsstilsbilder, noe som gir merkevaren et mer profesjonelt uttrykk.</span></span></span></span></span></span></span></font></span></span></p>",
+    "projects.1.gallery.7": "<font color=\"#000001\"><font face=\"title\"><span><i></i></span></font></font><span class=\"w500\"><font color=\"#000001\"><font face=\"title\"><span><i>Brandbook</i></span></font></font></span><div><span class=\"w500\"><span><font color=\"#000001\"><span><span><span class=\"z\" style=\"font-size: 1.18em; --tz: 1.18\"></span></span></span></font></span><span><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><span class=\"w500\"><font color=\"#000001\"><span><span><span><span class=\"z\" style=\"font-size: 1.18em; --tz: 1.18\"></span></span></span></span><span class=\"w400\"><span><span><span><span class=\"z\" style=\"font-size: 1.18em; --tz: 1.18\"></span></span></span></span><span class=\"w500\"><span><span><span><span class=\"z\" style=\"font-size: 1.18em; --tz: 1.18\">En brandbook for å presentere selskapet og produktene for forhandlere og samarbeidspartnere.&nbsp;</span></span></span></span><span><p><font face=\"sans\" size=\"4\"><span>Den gir en oversikt over alle produktene og fargepalettene, og samler merkevarehistorien og produktinformasjonen i en presentasjon.</span>&nbsp;</font></p></span></span><span><p><font face=\"sans\" size=\"4\"></font></p></span></span></font><span><p><font face=\"sans\" size=\"4\" color=\"#000001\"></font></p></span></span></span></span></span></span><span><span><span><span><span class=\"z\" style=\"font-size: 0.9em; --tz: 0.9\"><p><font face=\"sans\" size=\"4\" color=\"#000001\"><span class=\"w400\"></span></font></p></span></span></span></span><p><font face=\"sans\" size=\"4\" color=\"#000001\"><span class=\"w400\"></span></font></p></span></span><span><p><font face=\"sans\" size=\"4\" color=\"#000001\"></font></p></span></div>",
+    "site.hi": "Hei,",
+    "site.name": "Anna her",
+    "site.email": "tnadp17@gmail.com"
+  }
+}

@@ -3,27 +3,36 @@ import path from "path";
 import { head, put } from "@vercel/blob";
 import { revalidateTag, unstable_cache } from "next/cache";
 import { defaultContent } from "@/content/defaults";
+import publishedJson from "@/content/published.json";
 import type { Content } from "@/content/types";
 
-// Where edits are stored:
+// The site's content and media live in the code: src/content/published.json and public/media/.
+// That copy is always there, so the site never depends on Vercel Blob being reachable.
+//
+// Edits made later in /edit are stored on top of it:
 // - On Vercel with a connected Blob store: Vercel Blob. Older connections add
 //   BLOB_READ_WRITE_TOKEN; newer ones add BLOB_STORE_ID and sign in with Vercel OIDC.
 // - Locally without either: .data/content.json and public/uploads/.
+// A saved copy is only used when it is newer than published.json, so an older save
+// (or one that can't be read) never replaces the published content.
 export const blobEnabled = () => Boolean(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 const BLOB_KEY = "content/content.json";
 const LOCAL_FILE = path.join(process.cwd(), ".data", "content.json");
 const LOCAL_UPLOADS = path.join(process.cwd(), "public", "uploads");
+const published = publishedJson as unknown as Content & { savedAt: string };
+const PUBLISHED_AT = new Date(published.savedAt).getTime();
 
 async function readStored(): Promise<Partial<Content> | null> {
   try {
     if (blobEnabled()) {
       const meta = await head(BLOB_KEY).catch(() => null);
-      if (!meta) return null;
+      if (!meta || new Date(meta.uploadedAt).getTime() <= PUBLISHED_AT) return null;
       // The version query skips the CDN copy of an older save.
       const res = await fetch(`${meta.url}?v=${new Date(meta.uploadedAt).getTime()}`, { cache: "no-store" });
       return res.ok ? await res.json() : null;
     }
-    return JSON.parse(await fs.readFile(LOCAL_FILE, "utf8"));
+    const local = JSON.parse(await fs.readFile(LOCAL_FILE, "utf8"));
+    return new Date(local.savedAt ?? 0).getTime() > PUBLISHED_AT ? local : null;
   } catch {
     return null;
   }
@@ -31,7 +40,7 @@ async function readStored(): Promise<Partial<Content> | null> {
 
 /** Fill in anything missing from stored content with the defaults. */
 function normalize(stored: Partial<Content> | null): Content {
-  if (!stored) return defaultContent;
+  stored ??= published;
   const d = defaultContent;
   const site = { ...d.site, ...stored.site };
   site.about = { ...d.site.about, ...stored.site?.about };
@@ -44,7 +53,7 @@ export const getContent = unstable_cache(async () => normalize(await readStored(
 });
 
 export async function saveContent(content: Content) {
-  const json = JSON.stringify(content, null, 2);
+  const json = JSON.stringify({ ...content, savedAt: new Date().toISOString() }, null, 2);
   if (blobEnabled()) {
     await put(BLOB_KEY, json, {
       access: "public",
